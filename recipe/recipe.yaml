@@ -1,6 +1,6 @@
 context:
   name: jira-cli
-  version: "1.7.0"
+  version: "1.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/ankitpokhrel/jira-cli/archive/v${{ version }}.tar.gz
-  sha256: 6b1ecbd2228626cdc987548d8d83faae074c7a167cef737a9ac9180a03767154
+  sha256: 04b5f913da7a9bd4006da80084a4172e8aefebae3b54600fe53f8eb1267eae9e
 
 build:
   number: 0
